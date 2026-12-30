@@ -1,0 +1,65 @@
+[
+  {
+    "id": "PIR-2026-000160",
+    "title": "OlympiadBench: A Challenging Benchmark for Promoting AGI with Olympiad-Level Bilingual Multimodal Scientific Problems",
+    "journal": "arXiv:2402.14008v2",
+    "published": "2024-06-06",
+    "paperUrl": "https://arxiv.org/abs/2402.14008v2",
+    "scope": "泛 AI",
+    "category": "评分实现",
+    "claim": "OlympiadBench 推理脚本把模型答案传入参考答案的位置。分项容差不同时，重排可让原本应拒的候选通过，也可让合格候选失败。",
+    "level": "E2",
+    "assessment": "未评估",
+    "status": "未发现公开处理",
+    "created": "2026-12-30",
+    "updated": "2026-12-30",
+    "questions": [
+      {
+        "text": "原实验具体用哪个评分入口，实际回答有哪些分项换序？",
+        "resolved": false
+      }
+    ]
+  },
+  {
+    "id": "PIR-2026-000161",
+    "title": "Judging LLM-as-a-Judge with MT-Bench and Chatbot Arena",
+    "journal": "arXiv:2306.05685v4",
+    "published": "2023-12-24",
+    "paperUrl": "https://arxiv.org/abs/2306.05685v4",
+    "scope": "泛 AI",
+    "category": "裁判参考",
+    "claim": "FastChat 默认单答评分模式下，十道数学题的二十份提示中有五份含错误参考，涉及第 111、114、120 题。",
+    "level": "E2",
+    "assessment": "未评估",
+    "status": "未发现公开处理",
+    "created": "2026-12-30",
+    "updated": "2026-12-30",
+    "questions": [
+      {
+        "text": "固定真实回答和裁判后，更换参考能改变多少次评分？",
+        "resolved": false
+      }
+    ]
+  },
+  {
+    "id": "PIR-2026-000162",
+    "title": "QDSR: Accelerating Layer-7 Load Balancing by Direct Server Return with QUIC",
+    "journal": "USENIX ATC 2024",
+    "published": "2024-07-10",
+    "paperUrl": "https://www.usenix.org/system/files/atc24-wei.pdf",
+    "scope": "泛 AI",
+    "category": "图表复算",
+    "claim": "QDSR 图 9 按每组两柱高度直接计算，请求率增幅为 1.96% 至 17.47%。八组均提高，两组低于正文所述的 4.8%。",
+    "level": "E2",
+    "assessment": "未评估",
+    "status": "未发现公开处理",
+    "created": "2026-12-30",
+    "updated": "2026-12-30",
+    "questions": [
+      {
+        "text": "正文与图 9 是否使用相同批次及相同聚合顺序？",
+        "resolved": false
+      }
+    ]
+  }
+]

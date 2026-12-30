@@ -1,0 +1,94 @@
+[
+  {
+    "id": "EVID-000188",
+    "caseId": "PIR-2026-000160",
+    "position": "支持",
+    "source": "https://github.com/OpenBMB/OlympiadBench/blob/ba5b26a7e2849940b598a9159c1190daa2b9175f/inference/judge.py#L76-L90",
+    "description": "OlympiadBench 推理脚本把模型答案传入参考答案的位置。分项容差不同时，重排可让原本应拒的候选通过，也可让合格候选失败。",
+    "method": "核对 ba5b26a7 的 judge.py 第 84 行和 math_judger.py 的匹配逻辑。第 1350 题参考值 142、293.6 的容差分别为 1 和 0.1。交换输入后，候选第一项 293.0 的误差 0.6 可按 1 放行。",
+    "limitations": "只核实该标注、人工候选和公开代码，未完整复扫所有候选题或历史回答。无法量化论文成绩影响。",
+    "group": "arxiv-2402.14008v2",
+    "parents": [],
+    "credit": "OlympiadBench: A Challenging Benchmark for Promoting AGI with Olympiad-Level Bilingual Multimodal Scientific Problems 及公开材料，@vero-void 核查并提交（PR #262）",
+    "contributor": "@vero-void",
+    "review": "来源已核对",
+    "model": "投稿人披露使用 Gemini 与 Codex。维护侧以 Codex 核对材料与计算，在 Edge 自查互动和复制结果。自动检查不计为独立人工复核。",
+    "rights": "原创代码和文档按 MITNC-1.0 授权，原创数据按 CC BY 4.0 授权。第三方材料保留原许可。Hothan 数据保留 Apache-2.0 许可。",
+    "independence": "共同来源包括上游问题 20、同一评分器及 Hothan 数据。不重复计为独立证据。",
+    "replicated": false,
+    "response": false,
+    "imported": false,
+    "date": "2026-12-30",
+    "materials": "https://github.com/stlin256/paper-broadside/blob/922ed8794800541cf6125bb9edb65b50a77195e5/submissions/olympiadbench-judge-arg-swap/README.md",
+    "attachments": [
+      {
+        "label": "affected_items.csv",
+        "url": "https://github.com/stlin256/paper-broadside/blob/922ed8794800541cf6125bb9edb65b50a77195e5/submissions/olympiadbench-judge-arg-swap/evidence/affected_items.csv"
+      },
+      {
+        "label": "repro_judge_arg_swap.py",
+        "url": "https://github.com/stlin256/paper-broadside/blob/922ed8794800541cf6125bb9edb65b50a77195e5/submissions/olympiadbench-judge-arg-swap/evidence/repro_judge_arg_swap.py"
+      },
+      {
+        "label": "sources.md",
+        "url": "https://github.com/stlin256/paper-broadside/blob/922ed8794800541cf6125bb9edb65b50a77195e5/submissions/olympiadbench-judge-arg-swap/evidence/sources.md"
+      }
+    ]
+  },
+  {
+    "id": "EVID-000189",
+    "caseId": "PIR-2026-000161",
+    "position": "支持",
+    "source": "https://arxiv.org/abs/2306.05685v4",
+    "description": "FastChat 默认单答评分模式下，十道数学题的二十份提示中有五份含错误参考，涉及第 111、114、120 题。",
+    "method": "核对 587d5cf 的独立参考文件与两轮提示拼接路径。三角形面积为 3，骰子两问为 35/36 和 1，三次式唯一实根为 2。两条首答各出现两次，三条次答各一次。",
+    "limitations": "未调用裁判，提示包含错误参考不等于判错。第 113 题第二轮有歧义，未计为错误。",
+    "group": "arxiv-2306.05685v4",
+    "parents": [],
+    "credit": "Judging LLM-as-a-Judge with MT-Bench and Chatbot Arena 及公开材料，@yueguangfengye 核查并提交（PR #263）",
+    "contributor": "@yueguangfengye",
+    "review": "来源已核对",
+    "model": "投稿人披露使用 OpenAI Codex。维护侧以 Codex 核对材料与计算，在 Edge 自查互动和复制结果。自动检查不计为独立人工复核。",
+    "rights": "原创代码和文档按 MITNC-1.0 授权，原创数据按 CC BY 4.0 授权。第三方材料保留原许可。",
+    "independence": "共同来源包括FastChat 参考文件、默认提示程序与上游 PR 3158。不重复计为独立证据。",
+    "replicated": false,
+    "response": false,
+    "imported": false,
+    "date": "2026-12-30",
+    "materials": "https://github.com/stlin256/paper-broadside/blob/a89df1125ed2d8d1918480d7762f591a7a20548a/submissions/mtbench-math-reference/README.md",
+    "attachments": [
+      {
+        "label": "check_references.py",
+        "url": "https://github.com/stlin256/paper-broadside/blob/a89df1125ed2d8d1918480d7762f591a7a20548a/submissions/mtbench-math-reference/evidence/check_references.py"
+      }
+    ]
+  },
+  {
+    "id": "EVID-000190",
+    "caseId": "PIR-2026-000162",
+    "position": "支持",
+    "source": "https://www.usenix.org/system/files/atc24-wei.pdf#page=10",
+    "description": "QDSR 图 9 按每组两柱高度直接计算，请求率增幅为 1.96% 至 17.47%。八组均提高，两组低于正文所述的 4.8%。",
+    "method": "从第 10 页图 9 的矢量矩形扣去共同底线，再以代理柱高为分母。并行度 4 时，1K 和 32K 两组分别约为 1.96% 和 4.26%。",
+    "limitations": "先按轮计算增幅再取均值可能得到不同结果。缺少原始逐轮计数，未重跑系统。",
+    "group": "atc24-wei#page=10",
+    "parents": [],
+    "credit": "QDSR: Accelerating Layer-7 Load Balancing by Direct Server Return with QUIC 及公开材料，@Dioajs 核查并提交（PR #266）",
+    "contributor": "@Dioajs",
+    "review": "来源已核对",
+    "model": "投稿人披露使用 OpenAI Codex。维护侧以 Codex 核对材料与计算，在 Edge 自查互动和复制结果。自动检查不计为独立人工复核。",
+    "rights": "原创代码和文档按 MITNC-1.0 授权，原创数据按 CC BY 4.0 授权。第三方材料保留原许可。",
+    "independence": "共同来源包括同一论文的正文、图形与图例。不重复计为独立证据。",
+    "replicated": false,
+    "response": false,
+    "imported": false,
+    "date": "2026-12-30",
+    "materials": "https://github.com/stlin256/paper-broadside/blob/e1e466e8512933b41cdb3b734b5219d5f71a935c/submissions/qdsr-rpps/README.md",
+    "attachments": [
+      {
+        "label": "check.py",
+        "url": "https://github.com/stlin256/paper-broadside/blob/e1e466e8512933b41cdb3b734b5219d5f71a935c/submissions/qdsr-rpps/evidence/check.py"
+      }
+    ]
+  }
+]

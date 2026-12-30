@@ -1,0 +1,23 @@
+[
+  {
+    "id": "EVT-000184",
+    "caseId": "PIR-2026-000160",
+    "date": "2026-12-30",
+    "description": "首次登记 PR #262（922ed87，EVID-000188）。OlympiadBench 推理脚本把模型答案传入参考答案的位置。分项容差不同时，重排可让原本应拒的候选通过，也可让合格候选失败。公开材料足以按上述条件复算，列为 E2、未评估。",
+    "source": "https://github.com/stlin256/paper-broadside/pull/262"
+  },
+  {
+    "id": "EVT-000185",
+    "caseId": "PIR-2026-000161",
+    "date": "2026-12-30",
+    "description": "首次登记 PR #263（a89df11，EVID-000189）。FastChat 默认单答评分模式下，十道数学题的二十份提示中有五份含错误参考，涉及第 111、114、120 题。公开材料足以按上述条件复算，列为 E2、未评估。",
+    "source": "https://github.com/stlin256/paper-broadside/pull/263"
+  },
+  {
+    "id": "EVT-000186",
+    "caseId": "PIR-2026-000162",
+    "date": "2026-12-30",
+    "description": "首次登记 PR #266（e1e466e，EVID-000190）。QDSR 图 9 按每组两柱高度直接计算，请求率增幅为 1.96% 至 17.47%。八组均提高，两组低于正文所述的 4.8%。公开材料足以按上述条件复算，列为 E2、未评估。",
+    "source": "https://github.com/stlin256/paper-broadside/pull/266"
+  }
+]

@@ -70,5 +70,8 @@
   "EVID-000184": "submissions/dlbs-query-cost/README.md",
   "EVID-000185": "submissions/media-bias-f1/README.md",
   "EVID-000186": "submissions/word2vec-sampling/README.md",
-  "EVID-000187": "submissions/kernelbench-dropout-identical-model/README.md"
+  "EVID-000187": "submissions/kernelbench-dropout-identical-model/README.md",
+  "EVID-000188": "submissions/olympiadbench-judge-arg-swap/README.md",
+  "EVID-000189": "submissions/mtbench-math-reference/README.md",
+  "EVID-000190": "submissions/qdsr-rpps/README.md"
 }
