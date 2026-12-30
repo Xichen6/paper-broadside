@@ -52,5 +52,11 @@
   "EVID-000166": "submissions/chase-370m-figure3/README.md",
   "EVID-000167": "submissions/geom-gcn-neighbors/README.md",
   "EVID-000168": "submissions/maniskill-liftpeg-upright/README.md",
-  "EVID-000169": "submissions/androidworld-ir-duplicate-answer/README.md"
+  "EVID-000169": "submissions/androidworld-ir-duplicate-answer/README.md",
+  "EVID-000170": "submissions/robomimic-success-rate-grim/README.md",
+  "EVID-000171": "submissions/pi0-flow-matching-sign/README.md",
+  "EVID-000172": "submissions/locomo-adversarial-abstention/README.md",
+  "EVID-000173": "submissions/infinitebench-readme-score-mismatch/README.md",
+  "EVID-000174": "submissions/scicode-supplied-step-cap/README.md",
+  "EVID-000175": "submissions/diffusion-policy-sim-checkpoints/README.md"
 }

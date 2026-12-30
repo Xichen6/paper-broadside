@@ -383,7 +383,10 @@
     "evidenceId": "EVID-000116"
   },
   "PIR-2026-000091": {
-    "evidenceId": "EVID-000118"
+    "evidenceId": "EVID-000118",
+    "relatedIds": [
+      "EVID-000175"
+    ]
   },
   "PIR-2026-000092": {
     "evidenceId": "EVID-000119"
@@ -537,5 +540,20 @@
   },
   "PIR-2026-000142": {
     "evidenceId": "EVID-000169"
+  },
+  "PIR-2026-000143": {
+    "evidenceId": "EVID-000170"
+  },
+  "PIR-2026-000144": {
+    "evidenceId": "EVID-000171"
+  },
+  "PIR-2026-000145": {
+    "evidenceId": "EVID-000172"
+  },
+  "PIR-2026-000146": {
+    "evidenceId": "EVID-000173"
+  },
+  "PIR-2026-000147": {
+    "evidenceId": "EVID-000174"
   }
 }
