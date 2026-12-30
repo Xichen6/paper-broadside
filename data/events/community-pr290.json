@@ -1,0 +1,9 @@
+[
+  {
+    "id": "EVT-000193",
+    "caseId": "PIR-2026-000169",
+    "date": "2026-12-31",
+    "description": "首次登记 PR #290（6f10ebb，EVID-000197）。按论文式（3）直接代入表 8 的两项比率，33 组中有 30 组的综合分超出印刷舍入范围。公开材料足以按上述条件复算，列为 E2、未评估。",
+    "source": "https://github.com/stlin256/paper-broadside/pull/290"
+  }
+]

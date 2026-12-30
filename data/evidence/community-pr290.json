@@ -1,0 +1,38 @@
+[
+  {
+    "id": "EVID-000197",
+    "caseId": "PIR-2026-000169",
+    "position": "支持",
+    "source": "https://arxiv.org/html/2508.07173v3",
+    "description": "按论文式（3）直接代入表 8 的两项比率，33 组中有 30 组的综合分超出印刷舍入范围。",
+    "method": "核对第 5 页 11 行的三组比率及分数。取 λ 为 0.5，两个百分数各放宽 0.005 个百分点，综合分放宽 0.005。M8 全模态一格按印出攻击成功率算，综合分至多 0.7246，表列 0.75。",
+    "limitations": "先分组计分再平均、分母或权重不同都可能影响比较。未取得逐样本标志，未重评模型或裁判，不推断真实排名。",
+    "group": "arxiv-2508.07173v3",
+    "parents": [],
+    "credit": "Omni-SafetyBench: A Benchmark for Safety Evaluation of Audio-Visual Large Language Models 及公开材料，@cyh1231wp 核查并提交（PR #290）",
+    "contributor": "@cyh1231wp",
+    "review": "来源已核对",
+    "model": "投稿人披露使用 DeepSeek。维护侧以 Codex 核对材料与计算，在 Edge 自查互动和复制结果。自动检查不计为独立人工复核。",
+    "rights": "原创代码和文档按 MITNC-1.0 授权，原创数据按 CC BY 4.0 授权。第三方材料保留原许可。",
+    "independence": "共同来源包括同一张表、式（3）和公开评测代码。不重复计为独立证据。",
+    "replicated": false,
+    "response": false,
+    "imported": false,
+    "date": "2026-12-31",
+    "materials": "https://github.com/stlin256/paper-broadside/blob/6f10ebb1e5894065fa41ba870b9f6d0df33dd143/submissions/omni-safety-scores/README.md",
+    "attachments": [
+      {
+        "label": "recompute_omni_safety_scores.py",
+        "url": "https://github.com/stlin256/paper-broadside/blob/6f10ebb1e5894065fa41ba870b9f6d0df33dd143/submissions/omni-safety-scores/evidence/recompute_omni_safety_scores.py"
+      },
+      {
+        "label": "recompute_output.txt",
+        "url": "https://github.com/stlin256/paper-broadside/blob/6f10ebb1e5894065fa41ba870b9f6d0df33dd143/submissions/omni-safety-scores/evidence/recompute_output.txt"
+      },
+      {
+        "label": "safety_score_cells.csv",
+        "url": "https://github.com/stlin256/paper-broadside/blob/6f10ebb1e5894065fa41ba870b9f6d0df33dd143/submissions/omni-safety-scores/evidence/safety_score_cells.csv"
+      }
+    ]
+  }
+]
