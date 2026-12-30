@@ -1,0 +1,58 @@
+[
+  {
+    "id": "EVT-000176",
+    "caseId": "PIR-2026-000152",
+    "date": "2026-12-30",
+    "description": "首次登记 PR #86（6d8b429，EVID-000180）。公开 RoboLab 三根香蕉任务只检查三根候选。若一根候选进入、原有两根只剩一根，箱内仅两根也可能触发成功。公开材料足以按上述条件复算，列为 E2、未评估。",
+    "source": "https://github.com/stlin256/paper-broadside/pull/86"
+  },
+  {
+    "id": "EVT-000177",
+    "caseId": "PIR-2026-000153",
+    "date": "2026-12-30",
+    "description": "首次登记 PR #90（8037fbc，EVID-000181）。AMO-Bench 第 35 题允许非负子项的修订版仍列 7657。按修订规则复算，先手胜的初值有 3906 个。公开材料足以按上述条件复算，列为 E2、未评估。",
+    "source": "https://github.com/stlin256/paper-broadside/pull/90"
+  },
+  {
+    "id": "EVT-000178",
+    "caseId": "PIR-2026-000154",
+    "date": "2026-12-30",
+    "description": "首次登记 PR #256（9b8f35e，EVID-000182）。正文按节点重访次数的最大值计算循环次数，附录和公开函数取首个重复节点的重访次数，构造路径上分别为 2 和 1。公开材料足以按上述条件复算，列为 E2、未评估。",
+    "source": "https://github.com/stlin256/paper-broadside/pull/256"
+  },
+  {
+    "id": "EVT-000179",
+    "caseId": "PIR-2026-000155",
+    "date": "2026-12-30",
+    "description": "首次登记 PR #257（61edfbc，EVID-000183）。第 2 节线性老虎机允许安全动作奖励为负时，引理 3 的乐观性不等式有一维反例。公开材料足以按上述条件复算，列为 E2、未评估。",
+    "source": "https://github.com/stlin256/paper-broadside/pull/257"
+  },
+  {
+    "id": "EVT-000180",
+    "caseId": "PIR-2026-000156",
+    "date": "2026-12-30",
+    "description": "首次登记 PR #258（6336ca7，EVID-000184）。DLBS 附录表 2 假定每次查询 15 秒，1600 次对应 24000 秒，表列约 102400 秒。公开材料足以按上述条件复算，列为 E2、未评估。",
+    "source": "https://github.com/stlin256/paper-broadside/pull/258"
+  },
+  {
+    "id": "EVT-000181",
+    "caseId": "PIR-2026-000157",
+    "date": "2026-12-30",
+    "description": "首次登记 PR #259（210c2ec，EVID-000185）。若每组准确率和两个分类别 F1 来自同一组二分类计数，表 5 的 64 组数据即使计入舍入误差也均不相容。公开材料足以按上述条件复算，列为 E2、未评估。",
+    "source": "https://github.com/stlin256/paper-broadside/pull/259"
+  },
+  {
+    "id": "EVT-000182",
+    "caseId": "PIR-2026-000158",
+    "date": "2026-12-30",
+    "description": "首次登记 PR #260（3e89c95，EVID-000186）。word2vec 式（5）和 2017 年公开代码的高频词抽样规则不同。相对词频为门槛四倍时，保留门槛分别为 0.50 和 0.75。公开材料足以按上述条件复算，列为 E2、未评估。",
+    "source": "https://github.com/stlin256/paper-broadside/pull/260"
+  },
+  {
+    "id": "EVT-000183",
+    "caseId": "PIR-2026-000159",
+    "date": "2026-12-30",
+    "description": "首次登记 PR #252（e1e793e，EVID-000187）。KernelBench 第 2 级第 66 题在 CPU、批量 8、fp32 对照中，权重相同的模型训练模式下五次均未通过，切换至推理模式则全部通过。公开材料足以按上述条件复算，列为 E2、未评估。",
+    "source": "https://github.com/stlin256/paper-broadside/pull/252"
+  }
+]

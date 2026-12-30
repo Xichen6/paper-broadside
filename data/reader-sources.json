@@ -62,5 +62,13 @@
   "EVID-000176": "submissions/vsr-caption/README.md",
   "EVID-000177": "submissions/ofa-test-selection/README.md",
   "EVID-000178": "submissions/metaworld-plus-ml25-overlap/README.md",
-  "EVID-000179": "submissions/mmau-choice-order/README.md"
+  "EVID-000179": "submissions/mmau-choice-order/README.md",
+  "EVID-000180": "submissions/robolab-bananas-total-count/README.md",
+  "EVID-000181": "submissions/amo-bench-problem35-answer/README.md",
+  "EVID-000182": "submissions/reasoning-cycle-count/README.md",
+  "EVID-000183": "submissions/safe-bandit-lemma3/README.md",
+  "EVID-000184": "submissions/dlbs-query-cost/README.md",
+  "EVID-000185": "submissions/media-bias-f1/README.md",
+  "EVID-000186": "submissions/word2vec-sampling/README.md",
+  "EVID-000187": "submissions/kernelbench-dropout-identical-model/README.md"
 }

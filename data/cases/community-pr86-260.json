@@ -1,0 +1,170 @@
+[
+  {
+    "id": "PIR-2026-000152",
+    "title": "RoboLab: A High-Fidelity Simulation Benchmark for Analysis of Task Generalist Policies",
+    "journal": "arXiv:2604.09860v4",
+    "published": "2026-08-14",
+    "paperUrl": "https://arxiv.org/abs/2604.09860v4",
+    "scope": "泛 AI",
+    "category": "评分实现",
+    "claim": "公开 RoboLab 三根香蕉任务只检查三根候选。若一根候选进入、原有两根只剩一根，箱内仅两根也可能触发成功。",
+    "level": "E2",
+    "assessment": "未评估",
+    "status": "未发现公开处理",
+    "created": "2026-12-30",
+    "updated": "2026-12-30",
+    "questions": [
+      {
+        "text": "原始回合首次结算时，原有物体是否仍在箱内？",
+        "resolved": false
+      }
+    ]
+  },
+  {
+    "id": "PIR-2026-000153",
+    "title": "AMO-Bench: Large Language Models Still Struggle in High School Math Competitions",
+    "journal": "arXiv:2510.26768v1",
+    "published": "2025-10-30",
+    "paperUrl": "https://arxiv.org/abs/2510.26768v1",
+    "scope": "泛 AI",
+    "category": "答案核对",
+    "claim": "AMO-Bench 第 35 题允许非负子项的修订版仍列 7657。按修订规则复算，先手胜的初值有 3906 个。",
+    "level": "E2",
+    "assessment": "未评估",
+    "status": "未发现公开处理",
+    "created": "2026-12-30",
+    "updated": "2026-12-30",
+    "questions": [
+      {
+        "text": "历史评分各自使用哪版题面和答案？",
+        "resolved": false
+      }
+    ]
+  },
+  {
+    "id": "PIR-2026-000154",
+    "title": "Topology of Reasoning: Understanding Large Reasoning Models through Reasoning Graph Properties",
+    "journal": "NeurIPS 2025",
+    "published": "2025-12-02",
+    "paperUrl": "https://papers.nips.cc/paper_files/paper/2025/file/147521db4d049c75cf18d9ff96bf68f5-Paper-Conference.pdf",
+    "scope": "泛 AI",
+    "category": "算法定义",
+    "claim": "正文按节点重访次数的最大值计算循环次数，附录和公开函数取首个重复节点的重访次数，构造路径上分别为 2 和 1。",
+    "level": "E2",
+    "assessment": "未评估",
+    "status": "未发现公开处理",
+    "created": "2026-12-30",
+    "updated": "2026-12-30",
+    "questions": [
+      {
+        "text": "原图使用哪版计数函数，换定义后各区间频数如何变化？",
+        "resolved": false
+      }
+    ]
+  },
+  {
+    "id": "PIR-2026-000155",
+    "title": "Provably Efficient RL under Episode-Wise Safety in Constrained MDPs with Linear Function Approximation",
+    "journal": "NeurIPS 2025",
+    "published": "2025-12-02",
+    "paperUrl": "https://papers.nips.cc/paper_files/paper/2025/file/435e8fbbfc2c6072d4f3a5cb6e56a39a-Paper-Conference.pdf",
+    "scope": "泛 AI",
+    "category": "证明条件",
+    "claim": "第 2 节线性老虎机允许安全动作奖励为负时，引理 3 的乐观性不等式有一维反例。",
+    "level": "E2",
+    "assessment": "未评估",
+    "status": "未发现公开处理",
+    "created": "2026-12-30",
+    "updated": "2026-12-30",
+    "questions": [
+      {
+        "text": "引理是否需补充安全策略奖励非负等条件？",
+        "resolved": false
+      }
+    ]
+  },
+  {
+    "id": "PIR-2026-000156",
+    "title": "Inference-Time Text-to-Video Alignment with Diffusion Latent Beam Search",
+    "journal": "NeurIPS 2025",
+    "published": "2025-12-02",
+    "paperUrl": "https://papers.nips.cc/paper_files/paper/2025/file/13b501c58ae3bfe9635a259f4414e943-Paper-Conference.pdf",
+    "scope": "泛 AI",
+    "category": "表格复算",
+    "claim": "DLBS 附录表 2 假定每次查询 15 秒，1600 次对应 24000 秒，表列约 102400 秒。",
+    "level": "E2",
+    "assessment": "未评估",
+    "status": "未发现公开处理",
+    "created": "2026-12-30",
+    "updated": "2026-12-30",
+    "questions": [
+      {
+        "text": "两行总时长分别计入哪些开销？",
+        "resolved": false
+      }
+    ]
+  },
+  {
+    "id": "PIR-2026-000157",
+    "title": "Media Bias Detection Across Families of Language Models",
+    "journal": "NAACL 2024",
+    "published": "2024-06-16",
+    "paperUrl": "https://aclanthology.org/2024.naacl-long.227.pdf",
+    "scope": "泛 AI",
+    "category": "指标复算",
+    "claim": "若每组准确率和两个分类别 F1 来自同一组二分类计数，表 5 的 64 组数据即使计入舍入误差也均不相容。",
+    "level": "E2",
+    "assessment": "未评估",
+    "status": "未发现公开处理",
+    "created": "2026-12-30",
+    "updated": "2026-12-30",
+    "questions": [
+      {
+        "text": "各轮使用哪些样本、分母和聚合顺序？",
+        "resolved": false
+      }
+    ]
+  },
+  {
+    "id": "PIR-2026-000158",
+    "title": "Distributed Representations of Words and Phrases and their Compositionality",
+    "journal": "arXiv:1310.4546v1",
+    "published": "2013-10-16",
+    "paperUrl": "https://arxiv.org/abs/1310.4546v1",
+    "scope": "泛 AI",
+    "category": "公式与实现",
+    "claim": "word2vec 式（5）和 2017 年公开代码的高频词抽样规则不同。相对词频为门槛四倍时，保留门槛分别为 0.50 和 0.75。",
+    "level": "E2",
+    "assessment": "未评估",
+    "status": "未发现公开处理",
+    "created": "2026-12-30",
+    "updated": "2026-12-30",
+    "questions": [
+      {
+        "text": "表 1 的实验具体采用哪版代码及词频分母？",
+        "resolved": false
+      }
+    ]
+  },
+  {
+    "id": "PIR-2026-000159",
+    "title": "KernelBench: Can LLMs Write Efficient GPU Kernels?",
+    "journal": "arXiv:2502.10517v1",
+    "published": "2025-02-14",
+    "paperUrl": "https://arxiv.org/abs/2502.10517v1",
+    "scope": "泛 AI",
+    "category": "评分实现",
+    "claim": "KernelBench 第 2 级第 66 题在 CPU、批量 8、fp32 对照中，权重相同的模型训练模式下五次均未通过，切换至推理模式则全部通过。",
+    "level": "E2",
+    "assessment": "未评估",
+    "status": "未发现公开处理",
+    "created": "2026-12-30",
+    "updated": "2026-12-30",
+    "questions": [
+      {
+        "text": "原始评测的运行模式、精度和随机状态如何影响实际通过率？",
+        "resolved": false
+      }
+    ]
+  }
+]

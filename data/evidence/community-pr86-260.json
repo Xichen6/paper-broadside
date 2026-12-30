@@ -1,0 +1,258 @@
+[
+  {
+    "id": "EVID-000180",
+    "caseId": "PIR-2026-000152",
+    "position": "支持",
+    "source": "https://arxiv.org/html/2604.09860v4",
+    "description": "公开 RoboLab 三根香蕉任务只检查三根候选。若一根候选进入、原有两根只剩一根，箱内仅两根也可能触发成功。",
+    "method": "限定箱内物体均已脱离夹爪，核对 32 种状态。12 种通过，其中 9 种总数不等于三。原有两根都保留时八种均一致。",
+    "limitations": "仅讨论超过两步、尚未冻结时首次结算。未模拟可达性，不能把状态比例当成实际误判率。",
+    "group": "arxiv-2604.09860v4",
+    "parents": [],
+    "credit": "RoboLab: A High-Fidelity Simulation Benchmark for Analysis of Task Generalist Policies 及公开材料，@cyh1231wp 核查并提交（PR #86）",
+    "contributor": "@cyh1231wp",
+    "review": "来源已核对",
+    "model": "投稿人披露使用 DeepSeek。维护侧以 Codex 核对材料与计算，在 Edge 自查互动和复制结果。自动检查不计为独立人工复核。",
+    "rights": "原创代码和文档按 MITNC-1.0 授权，原创数据按 CC BY 4.0 授权。第三方材料保留原许可。",
+    "independence": "共同来源包括RoboLab 364f1b88 的任务、场景和结算逻辑。不重复计为独立证据。",
+    "replicated": false,
+    "response": false,
+    "imported": false,
+    "date": "2026-12-30",
+    "materials": "https://github.com/stlin256/paper-broadside/blob/6d8b429cafc566df2e0bbe1a4e68337bf43d5bf3/submissions/robolab-bananas-total-count/README.md",
+    "attachments": [
+      {
+        "label": "truth_table.csv",
+        "url": "https://github.com/stlin256/paper-broadside/blob/6d8b429cafc566df2e0bbe1a4e68337bf43d5bf3/submissions/robolab-bananas-total-count/evidence/truth_table.csv"
+      },
+      {
+        "label": "verify_output.txt",
+        "url": "https://github.com/stlin256/paper-broadside/blob/6d8b429cafc566df2e0bbe1a4e68337bf43d5bf3/submissions/robolab-bananas-total-count/evidence/verify_output.txt"
+      },
+      {
+        "label": "verify_robolab_banana_predicate.py",
+        "url": "https://github.com/stlin256/paper-broadside/blob/6d8b429cafc566df2e0bbe1a4e68337bf43d5bf3/submissions/robolab-bananas-total-count/evidence/verify_robolab_banana_predicate.py"
+      }
+    ]
+  },
+  {
+    "id": "EVID-000181",
+    "caseId": "PIR-2026-000153",
+    "position": "支持",
+    "source": "https://huggingface.co/datasets/meituan-longcat/AMO-Bench/tree/2f422616c25d862984408fbbfaed63a961e8e025",
+    "description": "AMO-Bench 第 35 题允许非负子项的修订版仍列 7657。按修订规则复算，先手胜的初值有 3906 个。",
+    "method": "对 1 至 10000 逐个递推总操作次数并取奇偶。6250 至 10000 的 3751 个初值均需 3906 步，不能计入先手胜。",
+    "limitations": "先行分析见 Hugging Face 讨论 4。仅在提取和解析成功时比较数值，未重评模型或榜单。",
+    "group": "arxiv-2510.26768v1",
+    "parents": [],
+    "credit": "AMO-Bench: Large Language Models Still Struggle in High School Math Competitions 及公开材料，@cyh1231wp 核查并提交（PR #90）",
+    "contributor": "@cyh1231wp",
+    "review": "来源已核对",
+    "model": "投稿人披露使用 DeepSeek。维护侧以 Codex 核对材料与计算，在 Edge 自查互动和复制结果。自动检查不计为独立人工复核。",
+    "rights": "原创代码和文档按 MITNC-1.0 授权，原创数据按 CC BY 4.0 授权。第三方材料保留原许可。AMO-Bench 第 35 题记录按原 MIT 许可提供，随附许可全文。",
+    "independence": "共同来源包括同一数据集、讨论 4 中 applesilicon 的先行分析及同一拆分规则。不重复计为独立证据。",
+    "replicated": false,
+    "response": false,
+    "imported": false,
+    "date": "2026-12-30",
+    "materials": "https://github.com/stlin256/paper-broadside/blob/8037fbc318991e13d4e25fc612b6136b8383f5ad/submissions/amo-bench-problem35-answer/README.md",
+    "attachments": [
+      {
+        "label": "AMO-Bench-LICENSE.txt",
+        "url": "https://github.com/stlin256/paper-broadside/blob/8037fbc318991e13d4e25fc612b6136b8383f5ad/submissions/amo-bench-problem35-answer/evidence/AMO-Bench-LICENSE.txt"
+      },
+      {
+        "label": "interval_breakdown.csv",
+        "url": "https://github.com/stlin256/paper-broadside/blob/8037fbc318991e13d4e25fc612b6136b8383f5ad/submissions/amo-bench-problem35-answer/evidence/interval_breakdown.csv"
+      },
+      {
+        "label": "problem35_record.json",
+        "url": "https://github.com/stlin256/paper-broadside/blob/8037fbc318991e13d4e25fc612b6136b8383f5ad/submissions/amo-bench-problem35-answer/evidence/problem35_record.json"
+      },
+      {
+        "label": "verify_amo_problem35.py",
+        "url": "https://github.com/stlin256/paper-broadside/blob/8037fbc318991e13d4e25fc612b6136b8383f5ad/submissions/amo-bench-problem35-answer/evidence/verify_amo_problem35.py"
+      },
+      {
+        "label": "verify_output.txt",
+        "url": "https://github.com/stlin256/paper-broadside/blob/8037fbc318991e13d4e25fc612b6136b8383f5ad/submissions/amo-bench-problem35-answer/evidence/verify_output.txt"
+      }
+    ]
+  },
+  {
+    "id": "EVID-000182",
+    "caseId": "PIR-2026-000154",
+    "position": "支持",
+    "source": "https://papers.nips.cc/paper_files/paper/2025/file/147521db4d049c75cf18d9ff96bf68f5-Paper-Conference.pdf#page=4",
+    "description": "正文按节点重访次数的最大值计算循环次数，附录和公开函数取首个重复节点的重访次数，构造路径上分别为 2 和 1。",
+    "method": "核对第 4、20 页和 5bd287d 的 utils.py。路径 0→1→0→1→2→1 中节点 0 重访一次、1 重访两次。末点改为 0 后两者均为 2。",
+    "limitations": "两种口径均检出循环。未重建图 5(a) 或核实出图代码版本。",
+    "group": "147521db4d049c75cf18d9ff96bf68f5",
+    "parents": [],
+    "credit": "Topology of Reasoning: Understanding Large Reasoning Models through Reasoning Graph Properties 及公开材料，@rashawnnamita 核查并提交（PR #256）",
+    "contributor": "@rashawnnamita",
+    "review": "来源已核对",
+    "model": "投稿人披露使用 OpenAI Codex。维护侧以 Codex 核对材料与计算，在 Edge 自查互动和复制结果。自动检查不计为独立人工复核。",
+    "rights": "原创代码和文档按 MITNC-1.0 授权，原创数据按 CC BY 4.0 授权。第三方材料保留原许可。",
+    "independence": "共同来源包括论文附录与作者公开代码。不重复计为独立证据。",
+    "replicated": false,
+    "response": false,
+    "imported": false,
+    "date": "2026-12-30",
+    "materials": "https://github.com/stlin256/paper-broadside/blob/9b8f35e85a52cd9c02d6663fc738b5a7dbaf9cfc/submissions/reasoning-cycle-count/README.md",
+    "attachments": [
+      {
+        "label": "check.py",
+        "url": "https://github.com/stlin256/paper-broadside/blob/9b8f35e85a52cd9c02d6663fc738b5a7dbaf9cfc/submissions/reasoning-cycle-count/evidence/check.py"
+      }
+    ]
+  },
+  {
+    "id": "EVID-000183",
+    "caseId": "PIR-2026-000155",
+    "position": "支持",
+    "source": "https://papers.nips.cc/paper_files/paper/2025/file/435e8fbbfc2c6072d4f3a5cb6e56a39a-Paper-Conference.pdf#page=29",
+    "description": "第 2 节线性老虎机允许安全动作奖励为负时，引理 3 的乐观性不等式有一维反例。",
+    "method": "核对第 3–5、29 页。动作 ±1、效用为零、门槛 −1。第 25 轮半径 1/5，混合奖励 −3/5 加补偿 4/5 得 1/5，低于 1。",
+    "limitations": "若安全策略奖励非负，此例不适用。第 3 节另有限制，未据此否定后续定理。",
+    "group": "435e8fbbfc2c6072d4f3a5cb6e56a39a",
+    "parents": [],
+    "credit": "Provably Efficient RL under Episode-Wise Safety in Constrained MDPs with Linear Function Approximation 及公开材料，@rashawnnamita 核查并提交（PR #257）",
+    "contributor": "@rashawnnamita",
+    "review": "来源已核对",
+    "model": "投稿人披露使用 OpenAI Codex。维护侧以 Codex 核对材料与计算，在 Edge 自查互动和复制结果。自动检查不计为独立人工复核。",
+    "rights": "原创代码和文档按 MITNC-1.0 授权，原创数据按 CC BY 4.0 授权。第三方材料保留原许可。",
+    "independence": "共同来源包括同文引理 3、26 与同一反例。不重复计为独立证据。",
+    "replicated": false,
+    "response": false,
+    "imported": false,
+    "date": "2026-12-30",
+    "materials": "https://github.com/stlin256/paper-broadside/blob/61edfbcf2290050beb7f728cb7a9f3a830069b6a/submissions/safe-bandit-lemma3/README.md",
+    "attachments": [
+      {
+        "label": "check.py",
+        "url": "https://github.com/stlin256/paper-broadside/blob/61edfbcf2290050beb7f728cb7a9f3a830069b6a/submissions/safe-bandit-lemma3/evidence/check.py"
+      }
+    ]
+  },
+  {
+    "id": "EVID-000184",
+    "caseId": "PIR-2026-000156",
+    "position": "支持",
+    "source": "https://papers.nips.cc/paper_files/paper/2025/file/13b501c58ae3bfe9635a259f4414e943-Paper-Conference.pdf#page=29",
+    "description": "DLBS 附录表 2 假定每次查询 15 秒，1600 次对应 24000 秒，表列约 102400 秒。",
+    "method": "核对第 29 页表注。另一行 64 次乘 15 得 960 秒，与表相符。两行总时长除以次数分别得到 64 秒和 15 秒。",
+    "limitations": "可能包含额外开销或两类查询耗时不同。未实测速度，不推断模型质量。",
+    "group": "13b501c58ae3bfe9635a259f4414e943",
+    "parents": [],
+    "credit": "Inference-Time Text-to-Video Alignment with Diffusion Latent Beam Search 及公开材料，@rashawnnamita 核查并提交（PR #258）",
+    "contributor": "@rashawnnamita",
+    "review": "来源已核对",
+    "model": "投稿人披露使用 OpenAI Codex。维护侧以 Codex 核对材料与计算，在 Edge 自查互动和复制结果。自动检查不计为独立人工复核。",
+    "rights": "原创代码和文档按 MITNC-1.0 授权，原创数据按 CC BY 4.0 授权。第三方材料保留原许可。",
+    "independence": "共同来源包括表 2 两行及同一计时假设。不重复计为独立证据。",
+    "replicated": false,
+    "response": false,
+    "imported": false,
+    "date": "2026-12-30",
+    "materials": "https://github.com/stlin256/paper-broadside/blob/6336ca78c3ef69a9df813dde1c61d50cac935cf1/submissions/dlbs-query-cost/README.md",
+    "attachments": [
+      {
+        "label": "check.py",
+        "url": "https://github.com/stlin256/paper-broadside/blob/6336ca78c3ef69a9df813dde1c61d50cac935cf1/submissions/dlbs-query-cost/evidence/check.py"
+      }
+    ]
+  },
+  {
+    "id": "EVID-000185",
+    "caseId": "PIR-2026-000157",
+    "position": "支持",
+    "source": "https://aclanthology.org/2024.naacl-long.227.pdf#page=6",
+    "description": "若每组准确率和两个分类别 F1 来自同一组二分类计数，表 5 的 64 组数据即使计入舍入误差也均不相容。",
+    "method": "提取第 6 页表 5 的 64 组三元组。按两类 F1 反推准确率区间。若每轮类别比例固定且同权平均，仍有 7 组超过必要上界。",
+    "limitations": "表注写微平均，表头按类分列。类别比例变化、无效回答排除或不同汇总规则均需查原始记录。",
+    "group": "2024.naacl-long.227#page=6",
+    "parents": [],
+    "credit": "Media Bias Detection Across Families of Language Models 及公开材料，@rashawnnamita 核查并提交（PR #259）",
+    "contributor": "@rashawnnamita",
+    "review": "来源已核对",
+    "model": "投稿人披露使用 OpenAI Codex。维护侧以 Codex 核对材料与计算，在 Edge 自查互动和复制结果。自动检查不计为独立人工复核。",
+    "rights": "原创代码和文档按 MITNC-1.0 授权，原创数据按 CC BY 4.0 授权。第三方材料保留原许可。",
+    "independence": "共同来源包括同一张表及其二分类计数假设。不重复计为独立证据。",
+    "replicated": false,
+    "response": false,
+    "imported": false,
+    "date": "2026-12-30",
+    "materials": "https://github.com/stlin256/paper-broadside/blob/210c2ec07d06550d2104daee5831eaf236a58f5a/submissions/media-bias-f1/README.md",
+    "attachments": [
+      {
+        "label": "check.py",
+        "url": "https://github.com/stlin256/paper-broadside/blob/210c2ec07d06550d2104daee5831eaf236a58f5a/submissions/media-bias-f1/evidence/check.py"
+      }
+    ]
+  },
+  {
+    "id": "EVID-000186",
+    "caseId": "PIR-2026-000158",
+    "position": "支持",
+    "source": "https://arxiv.org/pdf/1310.4546v1",
+    "description": "word2vec 式（5）和 2017 年公开代码的高频词抽样规则不同。相对词频为门槛四倍时，保留门槛分别为 0.50 和 0.75。",
+    "method": "核对第 4–5 页及 20c129a 的 word2vec.c。枚举 65536 个低位状态，因相等也保留，共有 49153 个通过。词频等于门槛时都保留。",
+    "limitations": "McCormick 2017 教程已指出差异。未确认原实验版本，不推算训练时间、实留词数或准确率。",
+    "group": "arxiv-1310.4546v1",
+    "parents": [],
+    "credit": "Distributed Representations of Words and Phrases and their Compositionality 及公开材料，@ConflagrationJ 核查并提交（PR #260）",
+    "contributor": "@ConflagrationJ",
+    "review": "来源已核对",
+    "model": "投稿人披露使用 OpenAI Codex。维护侧以 Codex 核对材料与计算，在 Edge 自查互动和复制结果。自动检查不计为独立人工复核。",
+    "rights": "原创代码和文档按 MITNC-1.0 授权，原创数据按 CC BY 4.0 授权。第三方材料保留原许可。",
+    "independence": "共同来源包括原公式、公开实现和已有教程。不重复计为独立证据。",
+    "replicated": false,
+    "response": false,
+    "imported": false,
+    "date": "2026-12-30",
+    "materials": "https://github.com/stlin256/paper-broadside/blob/3e89c95eb0ce66fb8fb99e95d1050f543d0fd1e5/submissions/word2vec-sampling/README.md",
+    "attachments": [
+      {
+        "label": "probe.py",
+        "url": "https://github.com/stlin256/paper-broadside/blob/3e89c95eb0ce66fb8fb99e95d1050f543d0fd1e5/submissions/word2vec-sampling/evidence/probe.py"
+      },
+      {
+        "label": "results.txt",
+        "url": "https://github.com/stlin256/paper-broadside/blob/3e89c95eb0ce66fb8fb99e95d1050f543d0fd1e5/submissions/word2vec-sampling/evidence/results.txt"
+      }
+    ]
+  },
+  {
+    "id": "EVID-000187",
+    "caseId": "PIR-2026-000159",
+    "position": "支持",
+    "source": "https://github.com/ScalingIntelligence/KernelBench/tree/423217d9fda91e0c2d67e4a43bf62f96f6d104f1",
+    "description": "KernelBench 第 2 级第 66 题在 CPU、批量 8、fp32 对照中，权重相同的模型训练模式下五次均未通过，切换至推理模式则全部通过。",
+    "method": "核对 423217d 的 eval.py 与第 66、83 题。维护侧另用同一 PyTorch 模块连续前向两次，保留两次调用间的随机数状态变化，复现训练模式 0/5 和推理模式 5/5。",
+    "limitations": "缩小批量的 CPU 对照未运行完整 GPU 评分。不能推论所有设备、种子或等价实现都失败，也不能据此确定榜单上限。",
+    "group": "arxiv-2502.10517v1",
+    "parents": [],
+    "credit": "KernelBench: Can LLMs Write Efficient GPU Kernels? 及公开材料，@kakaisjr 核查并提交（PR #252）",
+    "contributor": "@kakaisjr",
+    "review": "来源已核对",
+    "model": "投稿人披露使用 DeepSeek。维护侧以 Codex 核对材料与计算，在 Edge 自查互动和复制结果。自动检查不计为独立人工复核。",
+    "rights": "原创代码和文档按 MITNC-1.0 授权，原创数据按 CC BY 4.0 授权。第三方材料保留原许可。",
+    "independence": "共同来源包括同一评分入口和随机失活逻辑。不重复计为独立证据。",
+    "replicated": false,
+    "response": false,
+    "imported": false,
+    "date": "2026-12-30",
+    "materials": "https://github.com/stlin256/paper-broadside/blob/e1e793e57557cbf7bbab537e087dcc1e1d061258/submissions/kernelbench-dropout-identical-model/README.md",
+    "attachments": [
+      {
+        "label": "verify_kernelbench_dropout.py",
+        "url": "https://github.com/stlin256/paper-broadside/blob/e1e793e57557cbf7bbab537e087dcc1e1d061258/submissions/kernelbench-dropout-identical-model/evidence/verify_kernelbench_dropout.py"
+      },
+      {
+        "label": "verify_output.txt",
+        "url": "https://github.com/stlin256/paper-broadside/blob/e1e793e57557cbf7bbab537e087dcc1e1d061258/submissions/kernelbench-dropout-identical-model/evidence/verify_output.txt"
+      }
+    ]
+  }
+]
