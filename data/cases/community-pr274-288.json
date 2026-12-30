@@ -1,0 +1,44 @@
+[
+  {
+    "id": "PIR-2026-000170",
+    "title": "PhysioWave: A Multi-Scale Wavelet-Transformer for Physiological Signal Representation",
+    "journal": "arXiv:2506.10351v4",
+    "published": "2025-10-20",
+    "paperUrl": "https://arxiv.org/abs/2506.10351v4",
+    "scope": "泛 AI",
+    "category": "数据划分",
+    "claim": "论文写按受试者分组，公开的 EPN-612 脚本却能把同一测试用户的有效手势样本分给训练和测试两组。",
+    "level": "E2",
+    "assessment": "未评估",
+    "status": "未发现公开处理",
+    "created": "2026-12-31",
+    "updated": "2026-12-31",
+    "questions": [
+      {
+        "text": "表 2 实验实际使用的预处理版本和各组用户清单是什么？",
+        "resolved": false
+      }
+    ]
+  },
+  {
+    "id": "PIR-2026-000171",
+    "title": "MMTEB: Massive Multilingual Text Embedding Benchmark",
+    "journal": "arXiv:2502.13595v4",
+    "published": "2025-11-13",
+    "paperUrl": "https://arxiv.org/abs/2502.13595v4",
+    "scope": "泛 AI",
+    "category": "评测实现",
+    "claim": "在 WebLINX 候选重排的旧评分代码中，候选全部同分时，先输入正例就能让单条查询的 MRR@10 达到 1。",
+    "level": "E2",
+    "assessment": "未评估",
+    "status": "未发现公开处理",
+    "created": "2026-12-31",
+    "updated": "2026-12-31",
+    "questions": [
+      {
+        "text": "原始各模型有多少条查询在前十名附近出现会影响正例位置的同分？",
+        "resolved": false
+      }
+    ]
+  }
+]

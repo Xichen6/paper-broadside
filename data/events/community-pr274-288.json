@@ -1,0 +1,16 @@
+[
+  {
+    "id": "EVT-000194",
+    "caseId": "PIR-2026-000170",
+    "date": "2026-12-31",
+    "description": "首次登记 PR #274（6107727，EVID-000198）。论文写按受试者分组，公开的 EPN-612 脚本却能把同一测试用户的有效手势样本分给训练和测试两组。公开材料足以按上述条件复算，列为 E2、未评估。",
+    "source": "https://github.com/stlin256/paper-broadside/pull/274"
+  },
+  {
+    "id": "EVT-000195",
+    "caseId": "PIR-2026-000171",
+    "date": "2026-12-31",
+    "description": "首次登记 PR #288（51b841d，EVID-000199）。在 WebLINX 候选重排的旧评分代码中，候选全部同分时，先输入正例就能让单条查询的 MRR@10 达到 1。公开材料足以按上述条件复算，列为 E2、未评估。",
+    "source": "https://github.com/stlin256/paper-broadside/pull/288"
+  }
+]
