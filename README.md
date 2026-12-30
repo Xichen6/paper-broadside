@@ -149,6 +149,7 @@ Paper Broadside is a community-maintained evidence registry for AI research. Exp
   <br />
   <a href="https://github.com/Grivn"><img src="https://avatars.githubusercontent.com/u/56754250?s=144" width="72" height="72" alt="@Grivn" title="@Grivn" /></a>
   <a href="https://github.com/HexNocturne"><img src="https://avatars.githubusercontent.com/u/357629327?s=144" width="72" height="72" alt="@HexNocturne" title="@HexNocturne" /></a>
+  <a href="https://github.com/hobbescalvin414-tech"><img src="https://avatars.githubusercontent.com/u/267216810?s=144" width="72" height="72" alt="@hobbescalvin414-tech" title="@hobbescalvin414-tech" /></a>
   <a href="https://github.com/Hyatzy"><img src="https://avatars.githubusercontent.com/u/172515728?s=144" width="72" height="72" alt="@Hyatzy" title="@Hyatzy" /></a>
   <a href="https://github.com/hzeyu3958-cloud"><img src="https://avatars.githubusercontent.com/u/258392117?s=144" width="72" height="72" alt="@hzeyu3958-cloud" title="@hzeyu3958-cloud" /></a>
   <a href="https://github.com/jayjunjieqiu"><img src="https://avatars.githubusercontent.com/u/99636129?s=144" width="72" height="72" alt="@jayjunjieqiu" title="@jayjunjieqiu" /></a>
@@ -161,6 +162,7 @@ Paper Broadside is a community-maintained evidence registry for AI research. Exp
   <br />
   <a href="https://github.com/LingBengYing"><img src="https://avatars.githubusercontent.com/u/15210283?s=144" width="72" height="72" alt="@LingBengYing" title="@LingBengYing" /></a>
   <a href="https://github.com/MYsteryZhang"><img src="https://avatars.githubusercontent.com/u/52563882?s=144" width="72" height="72" alt="@MYsteryZhang" title="@MYsteryZhang" /></a>
+  <a href="https://github.com/pangqichenmmm"><img src="https://avatars.githubusercontent.com/u/55677423?s=144" width="72" height="72" alt="@pangqichenmmm" title="@pangqichenmmm" /></a>
   <a href="https://github.com/qianyan05"><img src="https://avatars.githubusercontent.com/u/175316992?s=144" width="72" height="72" alt="@qianyan05" title="@qianyan05" /></a>
   <a href="https://github.com/qingpuyuzecheng123"><img src="https://avatars.githubusercontent.com/u/375123864?s=144" width="72" height="72" alt="@qingpuyuzecheng123" title="@qingpuyuzecheng123" /></a>
   <a href="https://github.com/Qiongkura"><img src="https://avatars.githubusercontent.com/u/242418147?s=144" width="72" height="72" alt="@Qiongkura" title="@Qiongkura" /></a>

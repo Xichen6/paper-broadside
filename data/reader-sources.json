@@ -58,5 +58,9 @@
   "EVID-000172": "submissions/locomo-adversarial-abstention/README.md",
   "EVID-000173": "submissions/infinitebench-readme-score-mismatch/README.md",
   "EVID-000174": "submissions/scicode-supplied-step-cap/README.md",
-  "EVID-000175": "submissions/diffusion-policy-sim-checkpoints/README.md"
+  "EVID-000175": "submissions/diffusion-policy-sim-checkpoints/README.md",
+  "EVID-000176": "submissions/vsr-caption/README.md",
+  "EVID-000177": "submissions/ofa-test-selection/README.md",
+  "EVID-000178": "submissions/metaworld-plus-ml25-overlap/README.md",
+  "EVID-000179": "submissions/mmau-choice-order/README.md"
 }
