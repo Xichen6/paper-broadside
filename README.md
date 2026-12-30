@@ -154,6 +154,7 @@ Paper Broadside is a community-maintained evidence registry for AI research. Exp
   <a href="https://github.com/hobbescalvin414-tech"><img src="https://avatars.githubusercontent.com/u/267216810?s=144" width="72" height="72" alt="@hobbescalvin414-tech" title="@hobbescalvin414-tech" /></a>
   <a href="https://github.com/Hyatzy"><img src="https://avatars.githubusercontent.com/u/172515728?s=144" width="72" height="72" alt="@Hyatzy" title="@Hyatzy" /></a>
   <a href="https://github.com/hzeyu3958-cloud"><img src="https://avatars.githubusercontent.com/u/258392117?s=144" width="72" height="72" alt="@hzeyu3958-cloud" title="@hzeyu3958-cloud" /></a>
+  <a href="https://github.com/Ivanluv555"><img src="https://avatars.githubusercontent.com/u/258191597?s=144" width="72" height="72" alt="@Ivanluv555" title="@Ivanluv555" /></a>
   <a href="https://github.com/jayjunjieqiu"><img src="https://avatars.githubusercontent.com/u/99636129?s=144" width="72" height="72" alt="@jayjunjieqiu" title="@jayjunjieqiu" /></a>
   <a href="https://github.com/joey-nju"><img src="https://avatars.githubusercontent.com/u/322823342?s=144" width="72" height="72" alt="@joey-nju" title="@joey-nju" /></a>
   <a href="https://github.com/kakaisjr"><img src="https://avatars.githubusercontent.com/u/55672224?s=144" width="72" height="72" alt="@kakaisjr" title="@kakaisjr" /></a>
