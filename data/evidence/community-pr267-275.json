@@ -1,0 +1,198 @@
+[
+  {
+    "id": "EVID-000191",
+    "caseId": "PIR-2026-000163",
+    "position": "支持",
+    "source": "https://github.com/stepjam/RLBench/blob/02720bba4c73fe02eb75df946b8791b806028a9d/rlbench/tasks/remove_cups.py#L33-L46",
+    "description": "RLBench 复用 RemoveCups 任务对象时，先取两杯再取一杯会保留上回合的第二杯条件，正确取一杯也可能失败。",
+    "method": "核对 02720bb 的 init_episode、cleanup 和条件注册。初始一项加两项再加一项得到四项，旧的第二杯检测仍生效。",
+    "limitations": "投稿用替身对象验证条件，未跑物理仿真。仅用单杯变体或按 0 到 1 的顺序不触发这个反例。",
+    "group": "arxiv-1909.12271v1",
+    "parents": [],
+    "credit": "RLBench: The Robot Learning Benchmark & Learning Environment 及公开材料，@kakaisjr 核查并提交（PR #267）",
+    "contributor": "@kakaisjr",
+    "review": "来源已核对",
+    "model": "投稿人披露使用 DeepSeek。维护侧以 Codex 核对材料与计算，在 Edge 自查互动和复制结果。自动检查不计为独立人工复核。",
+    "rights": "原创代码和文档按 MITNC-1.0 授权，原创数据按 CC BY 4.0 授权。第三方材料保留原许可。",
+    "independence": "共同来源包括RLBench 任务、条件及其替身测试。不重复计为独立证据。",
+    "replicated": false,
+    "response": false,
+    "imported": false,
+    "date": "2026-12-31",
+    "materials": "https://github.com/stlin256/paper-broadside/blob/3396189999fcc365e1de92d130a83e1f50c60887/submissions/rlbench-removecups-condition-carryover/README.md",
+    "attachments": [
+      {
+        "label": "verify_output.txt",
+        "url": "https://github.com/stlin256/paper-broadside/blob/3396189999fcc365e1de92d130a83e1f50c60887/submissions/rlbench-removecups-condition-carryover/evidence/verify_output.txt"
+      },
+      {
+        "label": "verify_remove_cups.py",
+        "url": "https://github.com/stlin256/paper-broadside/blob/3396189999fcc365e1de92d130a83e1f50c60887/submissions/rlbench-removecups-condition-carryover/evidence/verify_remove_cups.py"
+      }
+    ]
+  },
+  {
+    "id": "EVID-000192",
+    "caseId": "PIR-2026-000164",
+    "position": "支持",
+    "source": "https://github.com/xlang-ai/OSWorld/blob/d8fa07996d58e6d0b88932502716d91b6feb3f6a/evaluation_examples/examples/libreoffice_impress/b8adbc24-cef2-4b15-99d5-ecbe7ff445eb.json#L4",
+    "description": "OSWorld 指定 Impress 任务要求保持标题位置和字号。投稿人构造两份排版不同的文件，按任务选项得 1，默认选项得 0。",
+    "method": "比对 d8fa079 的任务 b8adbc24 与 slides.py。examine_shape 和 examine_font_size 均关闭，位置和字号的对应检查被跳过。",
+    "limitations": "仅核对配置及合成对照，未取得原始演示文稿或重跑桌面任务，不能据此推算原始得分。",
+    "group": "arxiv-2404.07972",
+    "parents": [],
+    "credit": "OSWorld: Benchmarking Multimodal Agents for Open-Ended Tasks in Real Computer Environments 及公开材料，@kakaisjr 核查并提交（PR #268）",
+    "contributor": "@kakaisjr",
+    "review": "来源已核对",
+    "model": "投稿人披露使用 DeepSeek。维护侧以 Codex 核对材料与计算，在 Edge 自查互动和复制结果。自动检查不计为独立人工复核。",
+    "rights": "原创代码和文档按 MITNC-1.0 授权，原创数据按 CC BY 4.0 授权。第三方材料保留原许可。",
+    "independence": "共同来源包括该任务配置与同一幻灯片评分器。不重复计为独立证据。",
+    "replicated": false,
+    "response": false,
+    "imported": false,
+    "date": "2026-12-31",
+    "materials": "https://github.com/stlin256/paper-broadside/blob/f859b6dfac2b272e11cb11fb0c97691dea0394e2/submissions/osworld-impress-title-format/README.md",
+    "attachments": [
+      {
+        "label": "verify_osworld_impress.py",
+        "url": "https://github.com/stlin256/paper-broadside/blob/f859b6dfac2b272e11cb11fb0c97691dea0394e2/submissions/osworld-impress-title-format/evidence/verify_osworld_impress.py"
+      },
+      {
+        "label": "verify_output.txt",
+        "url": "https://github.com/stlin256/paper-broadside/blob/f859b6dfac2b272e11cb11fb0c97691dea0394e2/submissions/osworld-impress-title-format/evidence/verify_output.txt"
+      }
+    ]
+  },
+  {
+    "id": "EVID-000193",
+    "caseId": "PIR-2026-000165",
+    "position": "支持",
+    "source": "https://github.com/OpenMOSS/VLABench/blob/cf588fe60c0c7282174fe979f5913170cfe69017/VLABench/tasks/hierarchical_tasks/primitive/physical_series/density_qa.py#L9-L36",
+    "description": "VLABench 的 density_qa 把材料密度名次用作按钮序号。投稿人复算两组各 1000 个种子，分别有 687 和 662 个配置的目标按钮与指令不符。",
+    "method": "核对 cf588fe 中材料抽样、排序和按钮绑定。按金属、石头、木头排列且问密度最小者时，木头在第三位，代码却选第一位。",
+    "limitations": "未运行仿真或策略，频率仅指该组种子的配置，不代表模型实际失分。",
+    "group": "arxiv-2412.18194v1",
+    "parents": [],
+    "credit": "VLABench: A Large-Scale Benchmark for Language-Conditioned Robotics Manipulation with Long-Horizon Reasoning Tasks 及公开材料，@kakaisjr 核查并提交（PR #269）",
+    "contributor": "@kakaisjr",
+    "review": "来源已核对",
+    "model": "投稿人披露使用 DeepSeek。维护侧以 Codex 核对材料与计算，在 Edge 自查互动和复制结果。自动检查不计为独立人工复核。",
+    "rights": "原创代码和文档按 MITNC-1.0 授权，原创数据按 CC BY 4.0 授权。第三方材料保留原许可。",
+    "independence": "共同来源包括同一配置生成器与按钮判据。不重复计为独立证据。",
+    "replicated": false,
+    "response": false,
+    "imported": false,
+    "date": "2026-12-31",
+    "materials": "https://github.com/stlin256/paper-broadside/blob/6d547fc9a78936d815e26d8e300a696d97730c8d/submissions/vlabench-density-qa-target-button/README.md",
+    "attachments": [
+      {
+        "label": "verify_density_qa.py",
+        "url": "https://github.com/stlin256/paper-broadside/blob/6d547fc9a78936d815e26d8e300a696d97730c8d/submissions/vlabench-density-qa-target-button/evidence/verify_density_qa.py"
+      },
+      {
+        "label": "verify_output.txt",
+        "url": "https://github.com/stlin256/paper-broadside/blob/6d547fc9a78936d815e26d8e300a696d97730c8d/submissions/vlabench-density-qa-target-button/evidence/verify_output.txt"
+      }
+    ]
+  },
+  {
+    "id": "EVID-000194",
+    "caseId": "PIR-2026-000166",
+    "position": "支持",
+    "source": "https://github.com/THUDM/AgentBench/blob/d1e4a10db08c87075c78972e48ecc182be03e2d5/data/os_interaction/data/7/bootstrap.json",
+    "description": "AgentBench 的 OS 任务 std-007-bootstrap-00084 把提交的计数又当成用户编号。示例中提交 0 通过，提交日志错误总数 3 失败。",
+    "method": "核对 d1e4a10 的 bootstrap.json 第 85 条及 task.py 参数路径。用户 0 和 3 均无错误记录，两个输入算出的参考计数都为零。",
+    "limitations": "仅核对单题判分逻辑，未运行完整服务和模型，未知历史结果受到的影响。",
+    "group": "arxiv-2308.03688v3",
+    "parents": [],
+    "credit": "AgentBench: Evaluating LLMs as Agents 及公开材料，@kakaisjr 核查并提交（PR #270）",
+    "contributor": "@kakaisjr",
+    "review": "来源已核对",
+    "model": "投稿人披露使用 DeepSeek。维护侧以 Codex 核对材料与计算，在 Edge 自查互动和复制结果。自动检查不计为独立人工复核。",
+    "rights": "原创代码和文档按 MITNC-1.0 授权，原创数据按 CC BY 4.0 授权。第三方材料保留原许可。",
+    "independence": "共同来源包括同一任务配置、评分入口和问题 151。不重复计为独立证据。",
+    "replicated": false,
+    "response": false,
+    "imported": false,
+    "date": "2026-12-31",
+    "materials": "https://github.com/stlin256/paper-broadside/blob/dee5186f2847b7998cde7ae68a0fab3bad6d7920/submissions/agentbench-os-bootstrap-00084-selfref/README.md",
+    "attachments": [
+      {
+        "label": "verify_os_bootstrap_00084.py",
+        "url": "https://github.com/stlin256/paper-broadside/blob/dee5186f2847b7998cde7ae68a0fab3bad6d7920/submissions/agentbench-os-bootstrap-00084-selfref/evidence/verify_os_bootstrap_00084.py"
+      },
+      {
+        "label": "verify_output.txt",
+        "url": "https://github.com/stlin256/paper-broadside/blob/dee5186f2847b7998cde7ae68a0fab3bad6d7920/submissions/agentbench-os-bootstrap-00084-selfref/evidence/verify_output.txt"
+      }
+    ]
+  },
+  {
+    "id": "EVID-000195",
+    "caseId": "PIR-2026-000167",
+    "position": "支持",
+    "source": "https://github.com/robocasa/robocasa/blob/8471065f52d088a0070d310c0d6ed599d099089e/robocasa/environments/kitchen/composite/packing_lunches/pack_food_by_temp.py#L193-L211",
+    "description": "PackFoodByTemp 的两种冷热分装方式只有一种要求夹爪远离物体。第一种分装正确时，夹爪仍靠近也可返回成功。",
+    "method": "核对 8471065 第 193–211 行。Python 中 and 优先于 or。把四个远离条件都设为假，第一分支为真时仍通过，仅第二分支为真则失败。",
+    "limitations": "布尔对照未运行物理引擎或策略，未核实论文成绩变化。",
+    "group": "arxiv-2603.04356v1",
+    "parents": [],
+    "credit": "RoboCasa365: A Large-Scale Simulation Framework for Training and Benchmarking Generalist Robots 及公开材料，@kakaisjr 核查并提交（PR #272）",
+    "contributor": "@kakaisjr",
+    "review": "来源已核对",
+    "model": "投稿人披露使用 DeepSeek。维护侧以 Codex 核对材料与计算，在 Edge 自查互动和复制结果。自动检查不计为独立人工复核。",
+    "rights": "原创代码和文档按 MITNC-1.0 授权，原创数据按 CC BY 4.0 授权。第三方材料保留原许可。",
+    "independence": "共同来源包括RoboCasa365 同一任务的两条判定分支。不重复计为独立证据。",
+    "replicated": false,
+    "response": false,
+    "imported": false,
+    "date": "2026-12-31",
+    "materials": "https://github.com/stlin256/paper-broadside/blob/b2fadb3988d3dd7df96177bde59666512191840c/submissions/robocasa-packfood-temperature-far/README.md",
+    "attachments": [
+      {
+        "label": "verify_output.txt",
+        "url": "https://github.com/stlin256/paper-broadside/blob/b2fadb3988d3dd7df96177bde59666512191840c/submissions/robocasa-packfood-temperature-far/evidence/verify_output.txt"
+      },
+      {
+        "label": "verify_packfood_far.py",
+        "url": "https://github.com/stlin256/paper-broadside/blob/b2fadb3988d3dd7df96177bde59666512191840c/submissions/robocasa-packfood-temperature-far/evidence/verify_packfood_far.py"
+      }
+    ]
+  },
+  {
+    "id": "EVID-000196",
+    "caseId": "PIR-2026-000168",
+    "position": "支持",
+    "source": "https://arxiv.org/html/2606.27079v2",
+    "description": "以公开仓库的五类场景数对表 III 加权，六个可比值中五个与表 II 的差异超过两表舍入余量。ACT 的 CC 复算约 0.435，表 II 为 0.39。",
+    "method": "核对论文第 5 页和 3da8b97。ACT 各类 6×CC 加 13×SASR 的最小值为 4.12，表 II 对应值为 3.90。即使两边各放宽 0.095 也不相交。",
+    "limitations": "分类计数来自仓库。共同加权要求相同分组和回合口径，未核实历史日志、检查点或子集，不能确定哪张表需要更改。",
+    "group": "arxiv-2606.27079v2",
+    "parents": [],
+    "credit": "ForesightSafety-VLA: A Unified Diagnostic Safety Benchmark for Vision-Language-Action Models 及公开材料，@kakaisjr 核查并提交（PR #275）",
+    "contributor": "@kakaisjr",
+    "review": "来源已核对",
+    "model": "投稿人披露使用 DeepSeek。维护侧以 Codex 核对材料与计算，在 Edge 自查互动和复制结果。自动检查不计为独立人工复核。",
+    "rights": "原创代码和文档按 MITNC-1.0 授权，原创数据按 CC BY 4.0 授权。第三方材料保留原许可。",
+    "independence": "共同来源包括两张论文表格及同源的公开仓库转录和分类表。不重复计为独立证据。",
+    "replicated": false,
+    "response": false,
+    "imported": false,
+    "date": "2026-12-31",
+    "materials": "https://github.com/stlin256/paper-broadside/blob/ff77db2b69ebd160afd66e9d3940918f8dad5a3f/submissions/foresightsafety-table-ii-iii-weights/README.md",
+    "attachments": [
+      {
+        "label": "share_card_preview.txt",
+        "url": "https://github.com/stlin256/paper-broadside/blob/ff77db2b69ebd160afd66e9d3940918f8dad5a3f/submissions/foresightsafety-table-ii-iii-weights/evidence/share_card_preview.txt"
+      },
+      {
+        "label": "verify_output.txt",
+        "url": "https://github.com/stlin256/paper-broadside/blob/ff77db2b69ebd160afd66e9d3940918f8dad5a3f/submissions/foresightsafety-table-ii-iii-weights/evidence/verify_output.txt"
+      },
+      {
+        "label": "verify_table_weights.py",
+        "url": "https://github.com/stlin256/paper-broadside/blob/ff77db2b69ebd160afd66e9d3940918f8dad5a3f/submissions/foresightsafety-table-ii-iii-weights/evidence/verify_table_weights.py"
+      }
+    ]
+  }
+]

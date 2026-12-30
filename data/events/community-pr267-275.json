@@ -1,0 +1,44 @@
+[
+  {
+    "id": "EVT-000187",
+    "caseId": "PIR-2026-000163",
+    "date": "2026-12-31",
+    "description": "首次登记 PR #267（3396189，EVID-000191）。RLBench 复用 RemoveCups 任务对象时，先取两杯再取一杯会保留上回合的第二杯条件，正确取一杯也可能失败。公开材料足以按上述条件复算，列为 E2、未评估。",
+    "source": "https://github.com/stlin256/paper-broadside/pull/267"
+  },
+  {
+    "id": "EVT-000188",
+    "caseId": "PIR-2026-000164",
+    "date": "2026-12-31",
+    "description": "首次登记 PR #268（f859b6d，EVID-000192）。OSWorld 指定 Impress 任务要求保持标题位置和字号。投稿人构造两份排版不同的文件，按任务选项得 1，默认选项得 0。公开材料足以按上述条件复算，列为 E2、未评估。",
+    "source": "https://github.com/stlin256/paper-broadside/pull/268"
+  },
+  {
+    "id": "EVT-000189",
+    "caseId": "PIR-2026-000165",
+    "date": "2026-12-31",
+    "description": "首次登记 PR #269（6d547fc，EVID-000193）。VLABench 的 density_qa 把材料密度名次用作按钮序号。投稿人复算两组各 1000 个种子，分别有 687 和 662 个配置的目标按钮与指令不符。公开材料足以按上述条件复算，列为 E2、未评估。",
+    "source": "https://github.com/stlin256/paper-broadside/pull/269"
+  },
+  {
+    "id": "EVT-000190",
+    "caseId": "PIR-2026-000166",
+    "date": "2026-12-31",
+    "description": "首次登记 PR #270（dee5186，EVID-000194）。AgentBench 的 OS 任务 std-007-bootstrap-00084 把提交的计数又当成用户编号。示例中提交 0 通过，提交日志错误总数 3 失败。公开材料足以按上述条件复算，列为 E2、未评估。",
+    "source": "https://github.com/stlin256/paper-broadside/pull/270"
+  },
+  {
+    "id": "EVT-000191",
+    "caseId": "PIR-2026-000167",
+    "date": "2026-12-31",
+    "description": "首次登记 PR #272（b2fadb3，EVID-000195）。PackFoodByTemp 的两种冷热分装方式只有一种要求夹爪远离物体。第一种分装正确时，夹爪仍靠近也可返回成功。公开材料足以按上述条件复算，列为 E2、未评估。",
+    "source": "https://github.com/stlin256/paper-broadside/pull/272"
+  },
+  {
+    "id": "EVT-000192",
+    "caseId": "PIR-2026-000168",
+    "date": "2026-12-31",
+    "description": "首次登记 PR #275（ff77db2，EVID-000196）。以公开仓库的五类场景数对表 III 加权，六个可比值中五个与表 II 的差异超过两表舍入余量。ACT 的 CC 复算约 0.435，表 II 为 0.39。公开材料足以按上述条件复算，列为 E2、未评估。",
+    "source": "https://github.com/stlin256/paper-broadside/pull/275"
+  }
+]

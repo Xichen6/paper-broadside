@@ -73,5 +73,11 @@
   "EVID-000187": "submissions/kernelbench-dropout-identical-model/README.md",
   "EVID-000188": "submissions/olympiadbench-judge-arg-swap/README.md",
   "EVID-000189": "submissions/mtbench-math-reference/README.md",
-  "EVID-000190": "submissions/qdsr-rpps/README.md"
+  "EVID-000190": "submissions/qdsr-rpps/README.md",
+  "EVID-000191": "submissions/rlbench-removecups-condition-carryover/README.md",
+  "EVID-000192": "submissions/osworld-impress-title-format/README.md",
+  "EVID-000193": "submissions/vlabench-density-qa-target-button/README.md",
+  "EVID-000194": "submissions/agentbench-os-bootstrap-00084-selfref/README.md",
+  "EVID-000195": "submissions/robocasa-packfood-temperature-far/README.md",
+  "EVID-000196": "submissions/foresightsafety-table-ii-iii-weights/README.md"
 }

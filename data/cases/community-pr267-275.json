@@ -1,0 +1,128 @@
+[
+  {
+    "id": "PIR-2026-000163",
+    "title": "RLBench: The Robot Learning Benchmark & Learning Environment",
+    "journal": "arXiv:1909.12271v1",
+    "published": "2019-09-26",
+    "paperUrl": "https://arxiv.org/abs/1909.12271v1",
+    "scope": "泛 AI",
+    "category": "评分实现",
+    "claim": "RLBench 复用 RemoveCups 任务对象时，先取两杯再取一杯会保留上回合的第二杯条件，正确取一杯也可能失败。",
+    "level": "E2",
+    "assessment": "未评估",
+    "status": "未发现公开处理",
+    "created": "2026-12-31",
+    "updated": "2026-12-31",
+    "questions": [
+      {
+        "text": "实际评测中哪些回合复用了同一任务对象且由两杯切回一杯？",
+        "resolved": false
+      }
+    ]
+  },
+  {
+    "id": "PIR-2026-000164",
+    "title": "OSWorld: Benchmarking Multimodal Agents for Open-Ended Tasks in Real Computer Environments",
+    "journal": "arXiv:2404.07972",
+    "published": "2024-04-11",
+    "paperUrl": "https://arxiv.org/abs/2404.07972",
+    "scope": "泛 AI",
+    "category": "评分实现",
+    "claim": "OSWorld 指定 Impress 任务要求保持标题位置和字号。投稿人构造两份排版不同的文件，按任务选项得 1，默认选项得 0。",
+    "level": "E2",
+    "assessment": "未评估",
+    "status": "未发现公开处理",
+    "created": "2026-12-31",
+    "updated": "2026-12-31",
+    "questions": [
+      {
+        "text": "原文件与目标稿的标题样式有何差别，选项是否有意放宽？",
+        "resolved": false
+      }
+    ]
+  },
+  {
+    "id": "PIR-2026-000165",
+    "title": "VLABench: A Large-Scale Benchmark for Language-Conditioned Robotics Manipulation with Long-Horizon Reasoning Tasks",
+    "journal": "arXiv:2412.18194v1",
+    "published": "2024-12-24",
+    "paperUrl": "https://arxiv.org/abs/2412.18194v1",
+    "scope": "泛 AI",
+    "category": "任务配置",
+    "claim": "VLABench 的 density_qa 把材料密度名次用作按钮序号。投稿人复算两组各 1000 个种子，分别有 687 和 662 个配置的目标按钮与指令不符。",
+    "level": "E2",
+    "assessment": "未评估",
+    "status": "未发现公开处理",
+    "created": "2026-12-31",
+    "updated": "2026-12-31",
+    "questions": [
+      {
+        "text": "哪些评测使用该环境及其成功判定？",
+        "resolved": false
+      }
+    ]
+  },
+  {
+    "id": "PIR-2026-000166",
+    "title": "AgentBench: Evaluating LLMs as Agents",
+    "journal": "arXiv:2308.03688v3",
+    "published": "2025-10-04",
+    "paperUrl": "https://arxiv.org/abs/2308.03688v3",
+    "scope": "泛 AI",
+    "category": "评分实现",
+    "claim": "AgentBench 的 OS 任务 std-007-bootstrap-00084 把提交的计数又当成用户编号。示例中提交 0 通过，提交日志错误总数 3 失败。",
+    "level": "E2",
+    "assessment": "未评估",
+    "status": "未发现公开处理",
+    "created": "2026-12-31",
+    "updated": "2026-12-31",
+    "questions": [
+      {
+        "text": "题目是否应提供独立的目标用户参数，历史运行使用了哪版参考脚本？",
+        "resolved": false
+      }
+    ]
+  },
+  {
+    "id": "PIR-2026-000167",
+    "title": "RoboCasa365: A Large-Scale Simulation Framework for Training and Benchmarking Generalist Robots",
+    "journal": "arXiv:2603.04356v1",
+    "published": "2026-03-04",
+    "paperUrl": "https://arxiv.org/abs/2603.04356v1",
+    "scope": "泛 AI",
+    "category": "评分实现",
+    "claim": "PackFoodByTemp 的两种冷热分装方式只有一种要求夹爪远离物体。第一种分装正确时，夹爪仍靠近也可返回成功。",
+    "level": "E2",
+    "assessment": "未评估",
+    "status": "未发现公开处理",
+    "created": "2026-12-31",
+    "updated": "2026-12-31",
+    "questions": [
+      {
+        "text": "成功判定是否要求两种摆放方式都满足夹爪远离条件？",
+        "resolved": false
+      }
+    ]
+  },
+  {
+    "id": "PIR-2026-000168",
+    "title": "ForesightSafety-VLA: A Unified Diagnostic Safety Benchmark for Vision-Language-Action Models",
+    "journal": "arXiv:2606.27079v2",
+    "published": "2026-06-27",
+    "paperUrl": "https://arxiv.org/abs/2606.27079v2",
+    "scope": "泛 AI",
+    "category": "表格复算",
+    "claim": "以公开仓库的五类场景数对表 III 加权，六个可比值中五个与表 II 的差异超过两表舍入余量。ACT 的 CC 复算约 0.435，表 II 为 0.39。",
+    "level": "E2",
+    "assessment": "未评估",
+    "status": "未发现公开处理",
+    "created": "2026-12-31",
+    "updated": "2026-12-31",
+    "questions": [
+      {
+        "text": "两表使用哪些回合、分类映射、检查点和指标权重？",
+        "resolved": false
+      }
+    ]
+  }
+]
